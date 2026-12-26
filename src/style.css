@@ -1,0 +1,33 @@
+/* Warm and quiet, over the system's own light or dark colours. */
+:root { --accent-bg-color: #eda95f; --accent-fg-color: #38240c; }
+
+flowboxchild { padding: 0; border-radius: 18px; }
+.appcard { padding: 12px 14px; border-radius: 18px; background: color-mix(in srgb, currentColor 5%, transparent); transition: background 150ms; }
+flowboxchild:hover .appcard { background: color-mix(in srgb, currentColor 10%, transparent); }
+.empty { padding: 20px 18px; border-radius: 18px; background: color-mix(in srgb, currentColor 4%, transparent); color: color-mix(in srgb, currentColor 65%, transparent); }
+.bottom { padding: 10px 14px 10px 18px; }
+
+.tile { color: #fff; border-radius: 13px; background: linear-gradient(145deg, #8b8580, #6c6762); }
+.tile.big { border-radius: 24px; }
+.tile.deb, .tile.rpm { background: linear-gradient(145deg, #cf6480, #a94662); }
+.tile.appimage, .tile.tar { background: linear-gradient(145deg, #6390d6, #456fb8); }
+.tile.flatpak, .tile.flatpakref { background: linear-gradient(145deg, #55a89d, #368278); }
+
+.pill-tag {
+  font-size: 0.82em; font-weight: 700; padding: 3px 10px; border-radius: 99px;
+  color: color-mix(in srgb, var(--tint, currentColor) 75%, var(--window-fg-color));
+  background: color-mix(in srgb, var(--tint, currentColor) 16%, transparent);
+}
+.pill-tag.update { --tint: #c98a2b; }
+
+.remove { color: color-mix(in srgb, #d0574a 78%, var(--window-fg-color)); }
+
+.note { border-radius: 18px; padding: 16px 20px; background: color-mix(in srgb, var(--tint, #eda95f) 14%, transparent); }
+progressbar > trough, progressbar > trough > progress { min-height: 8px; border-radius: 99px; }
+.bottom progressbar > trough { min-height: 3px; }
+.note.good { --tint: #3a9d66; }
+.note.warn { --tint: #d9802e; }
+.note.bad { --tint: #d0574a; }
+
+.logbox { border-radius: 12px; background: color-mix(in srgb, currentColor 5%, transparent); }
+.log { background: none; font-family: monospace; font-size: 0.88em; color: color-mix(in srgb, currentColor 78%, transparent); }
